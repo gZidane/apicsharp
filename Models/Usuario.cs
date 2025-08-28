@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace api1.Models
 {
     public class Usuario
@@ -7,5 +9,9 @@ namespace api1.Models
         public string correo { get; set; }
 
         public string password { get; set; }
+
+
+        // Referencia a que un usuario tiene muchos post
+        public ICollection<Post> posts { get; set; }
     }
 }

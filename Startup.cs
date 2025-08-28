@@ -29,7 +29,7 @@ namespace api1
         {
             services.AddControllers();
 
-            var connectionString = "server=localhost;database=redsocial;user=root;password=;";
+            var connectionString = "server=localhost;database=spring;user=root;password=;";
         
             services.AddDbContext<AppDbContext>(options =>
                 options.UseMySql(connectionString)
